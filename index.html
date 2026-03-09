@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANGALAM HDPE PIPES - Premium Infrastructure</title>
+    <!-- Google Fonts for typography matching Figma -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=1.0.1">
+</head>
+<body>
+    <!-- Top Information Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="breadcrumbs">
+                Products <span class="chevron">></span> Two For One Twister
+            </div>
+            <div class="certifications-bar">
+                <span class="cert-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    BIS Certified
+                </span>
+                <span class="cert-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    ISO Certified
+                </span>
+                <span class="cert-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    CE Certified
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="main-nav" id="main-nav">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-red">MANGALAM</span>
+                <span class="logo-navy">HDPE PIPES</span>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#about">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#products">Products <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    </li>
+                </ul>
+                <button class="btn btn-navy">Contact Us</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sticky Navigation (Hidden initially) -->
+    <div class="sticky-header" id="sticky-header">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-red">MANGALAM</span>
+                <span class="logo-navy">HDPE PIPES</span>
+            </div>
+            <div class="sticky-actions">
+                <span class="sticky-price">₹4,80,000 - 7,90,000</span>
+                <button class="btn btn-navy" id="stickyQuoteBtn">Get Quote</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero section bg-light relative">
+        <div class="container grid-two-col align-start">
+            <!-- Left Side: Product Imagery -->
+            <div class="product-gallery">
+                <div class="main-image-container zoom-preview-container" id="mainImageContainer">
+                    <img src="https://placehold.co/1200x900/1D2E6F/FFFFFF/png?text=HDPE+Main+Coil" alt="HDPE Pipe Coil Main" id="mainCarouselImage" class="carousel-image">
+                    <img src="https://placehold.co/2400x1800/1D2E6F/FFFFFF/png?text=HDPE+Main+Coil+Zoom" alt="Zoomed view" class="zoom-image">
+                    
+                    <button class="nav-arrow prev-arrow" id="prevHeroImage" aria-label="Previous image">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <button class="nav-arrow next-arrow" id="nextHeroImage" aria-label="Next image">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                    <button class="expand-btn" id="expandImageBtn" aria-label="Expand image view">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </button>
+                </div>
+                
+                <!-- Thumbnails below main image -->
+                <div class="thumbnail-strip" id="thumbnailStrip">
+                    <div class="thumb active" data-highres="https://placehold.co/1200x900/1D2E6F/FFFFFF/png?text=HDPE+Main+Coil" data-superres="https://placehold.co/2400x1800/1D2E6F/FFFFFF/png?text=HDPE+Main+Coil+Zoom"><img src="https://placehold.co/150x150/1D2E6F/FFFFFF/png?text=Thumb+1" alt="Thumb 1"></div>
+                    <div class="thumb" data-highres="https://placehold.co/1200x900/E11D48/FFFFFF/png?text=HDPE+Joints" data-superres="https://placehold.co/2400x1800/E11D48/FFFFFF/png?text=HDPE+Joints+Zoom"><img src="https://placehold.co/150x150/E11D48/FFFFFF/png?text=Thumb+2" alt="Thumb 2"></div>
+                    <div class="thumb" data-highres="https://placehold.co/1200x900/0F172A/FFFFFF/png?text=HDPE+Installation" data-superres="https://placehold.co/2400x1800/0F172A/FFFFFF/png?text=HDPE+Installation+Zoom"><img src="https://placehold.co/150x150/0F172A/FFFFFF/png?text=Thumb+3" alt="Thumb 3"></div>
+                    <div class="thumb" data-highres="https://placehold.co/1200x900/475569/FFFFFF/png?text=HDPE+Factory" data-superres="https://placehold.co/2400x1800/475569/FFFFFF/png?text=HDPE+Factory+Zoom"><img src="https://placehold.co/150x150/475569/FFFFFF/png?text=Thumb+4" alt="Thumb 4"></div>
+                    <div class="thumb" data-highres="https://placehold.co/1200x900/2563EB/FFFFFF/png?text=HDPE+Testing" data-superres="https://placehold.co/2400x1800/2563EB/FFFFFF/png?text=HDPE+Testing+Zoom"><img src="https://placehold.co/150x150/2563EB/FFFFFF/png?text=Thumb+5" alt="Thumb 5"></div>
+                    <div class="thumb" data-highres="https://placehold.co/1200x900/059669/FFFFFF/png?text=HDPE+Shipping" data-superres="https://placehold.co/2400x1800/059669/FFFFFF/png?text=HDPE+Shipping+Zoom"><img src="https://placehold.co/150x150/059669/FFFFFF/png?text=Thumb+6" alt="Thumb 6"></div>
+                </div>
+            </div>
+
+            <!-- Right Side: Product Details & Price Card -->
+            <div class="product-info">
+                <h1 class="product-title">Premium HDPE Pipes & Coils for Modern Infrastructure</h1>
+                
+                <ul class="feature-bullets">
+                    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Leak-Proof Fusion Joints</li>
+                    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Superior Chemical Resistance</li>
+                    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 50+ Year Service Life</li>
+                    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Flexible Installation</li>
+                </ul>
+
+                <div class="price-card">
+                    <div class="price-amount">₹4,80,000 - 7,90,000</div>
+                    
+                    <div class="logistics-info">
+                        <div class="highlight-badge">Shipping: 6-12 days</div>
+                        <div class="highlight-badge">Returns: If returned within 7 days</div>
+                    </div>
+                    
+                    <div class="cert-chips">
+                        <span class="chip">ISO Certified</span>
+                        <span class="chip">BIS Certified</span>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <button class="btn btn-navy btn-large w-full" id="requestQuoteBtn">Get Custom Quote</button>
+                    <button class="btn btn-outline btn-large w-full" id="techSpecsBtn">
+                        View Technical Specs
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Logos Marquee -->
+    <section class="logo-marquee-section">
+        <p class="marquee-title">Trusted by Hundreds of Companies Globally</p>
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <!-- Repeated logos to create infinite loop effect -->
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+                <span class="marquee-logo">EUROFLEX</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Features Grid -->
+    <section class="section container">
+        <h2 class="section-title">Why MANGALAM HDPE?</h2>
+        <div class="features-grid-4">
+            <div class="feature-card">
+                <div class="icon-wrapper"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D2E6F" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+                <h3>Significant Cost Savings</h3>
+                <p>Lower installation and maintenance costs compared to traditional piping systems across long distances.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-wrapper"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D2E6F" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg></div>
+                <h3>Superior Chemical Resistance</h3>
+                <p>Immune to rust, rot, and biological growth, making it ideal for aggressive ground conditions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-wrapper"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D2E6F" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></div>
+                <h3>Exceptional Flexibility & Durability</h3>
+                <p>High impact resistance and flexibility allows handling of surge pressures and minimizes joint failure.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-wrapper"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D2E6F" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg></div>
+                <h3>Eco-Friendly Infrastructure</h3>
+                <p>Non-toxic material which requires significantly less energy to manufacture and is fully recyclable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications Table -->
+    <section class="section bg-light" id="specs-section">
+        <div class="container">
+            <h2 class="section-title">Technical Specifications at a Glance</h2>
+            <div class="table-container">
+                <table class="specs-table">
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Specification Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Material Grade</td>
+                            <td>PE 63, PE 80, PE 100 high-density polyethylene</td>
+                        </tr>
+                        <tr>
+                            <td>Pipe Diameter Range</td>
+                            <td>20mm to 1000mm OD (Outer Diameter)</td>
+                        </tr>
+                        <tr>
+                            <td>Pressure Rating</td>
+                            <td>PN 2.5 to PN 20 (Depending on wall thickness)</td>
+                        </tr>
+                        <tr>
+                            <td>Standard Lengths</td>
+                            <td>Straight lengths (6m, 12m), Coils (50m, 100m, 500m)</td>
+                        </tr>
+                        <tr>
+                            <td>Applicable Standards</td>
+                            <td>IS 4984, ISO 4427, DIN 8074/75</td>
+                        </tr>
+                        <tr>
+                            <td>Color Coding</td>
+                            <td>Black with blue stripes (Water), Yellow stripes (Gas)</td>
+                        </tr>
+                        <tr>
+                            <td>Temperature Tolerance</td>
+                            <td>-40°C to +60°C operational range</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="text-center mt-8">
+                <button class="btn btn-outline" id="downloadSpecsBtn">Download Full Technical Datasheet</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing Process Slider -->
+    <section class="section container">
+        <h2 class="section-title">Our Manufacturing Process</h2>
+        
+        <div class="process-slider-container">
+            <div class="process-progress-bar">
+                <div class="process-progress-fill" id="processProgress"></div>
+            </div>
+            <div class="process-step-indicator">
+                Step <span id="currentProcessStep">1</span> of 8
+            </div>
+            
+            <div class="process-content" id="processContent">
+                <div class="process-slide active">
+                    <h3>1. Quality Raw Material Selection</h3>
+                    <p>We begin by sourcing only the highest grade PE 100 polymer resin from certified global petrochemical suppliers ensuring base structural integrity.</p>
+                </div>
+                <!-- Other slides handled dynamically in JS for ease of structure, simulating the Figma component -->
+            </div>
+            
+            <div class="process-controls">
+                <button class="nav-arrow" id="prevProcessBtn" aria-label="Previous step">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button class="nav-arrow" id="nextProcessBtn" aria-label="Next step">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="section bg-light text-center">
+        <div class="container user-review-container">
+            <div class="quote-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="#1D2E6F" stroke="none"><path d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"/></svg>
+            </div>
+            <h2 class="testimonial-text">"Mangalam's HDPE pipes dramatically reduced our agricultural irrigation installation time. The coil flexibility and fusion joint integrity are unmatched in the Indian market."</h2>
+            <div class="testimonial-author">
+                <div class="author-avatar bg-navy">RK</div>
+                <div>
+                    <div class="author-name">Rajesh Kumar</div>
+                    <div class="author-role">Director of Operations, AgroFarm India</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section container max-w-800">
+        <h2 class="section-title text-center">Frequently Asked Questions</h2>
+        
+        <div class="faq-container">
+            <div class="faq-item open">
+                <button class="faq-question">
+                    What is the typical lifespan of a Mangalam HDPE pipe?
+                    <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Under normal operating pressures and temperatures (up to 20°C), our HDPE pipes are designed and certified to have a working service life exceeding 50 years with minimal maintenance required.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can HDPE pipes be used for hot water transportation?
+                    <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Standard HDPE pipes are generally rated for fluids up to 60°C under pressure. For higher temperatures, we recommend specific CPVC alternatives. Continuous high-temperature exposure will reduce the pressure rating and lifespan.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    What joining methods are recommended?
+                    <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        We recommend Butt Fusion and Electrofusion as the primary joining methods for permanent, leak-proof systems. Mechanical compression fittings can be used for smaller diameters and temporary installations.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals (Hidden by default) -->
+    
+    <!-- 1. Form Modal -->
+    <div class="modal-overlay" id="formModal">
+        <div class="modal-card form-modal-card">
+            <button class="modal-close-btn" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <h3 class="modal-title">Request Catalogue & Quote</h3>
+            <p class="modal-subtitle">Leave your details and our technical sales team will contact you within 24 hours.</p>
+            
+            <form class="lead-form" id="leadForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="E.g. John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Business Email</label>
+                    <input type="email" id="email" placeholder="john@company.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (Optional)</label>
+                    <input type="tel" id="phone" placeholder="+91 98765 43210">
+                </div>
+                <button type="submit" class="btn btn-navy w-full mt-4">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. Fullscreen Image Modal -->
+    <div class="modal-overlay" id="imageModal">
+        <button class="modal-close-btn fullscreen-close" aria-label="Close full screen view">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <img src="" alt="Fullscreen high-res view" id="fullscreenImageSrc" class="fullscreen-image">
+    </div>
+
+    <script src="script.js?v=1.0.1"></script>
+</body>
+</html>
